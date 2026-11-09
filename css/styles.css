@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Fredoka:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ovo&display=swap');
+
 html {
   box-sizing: border-box;
 }
@@ -11,4 +13,73 @@ html {
 body {
   color: black;
   background-color: #063270;
+}
+
+:root {
+    --primary-blue:#06327d;
+    --secondary-white: #ffffff;
+    --secondary-black: #000000;
+    --secondary-vegan:#209d5c;
+    --secondary-sunglow:#ffd034;
+    --secondary-light-blue: #cadbf8;
+    --font-family-body: Montserrat;
+    --font-size-body: 1.25rem;
+    --line-height-body: 1.5;
+    --margin-body: 0;
+    --font-size-h1: 3rem;
+    --font-weight-h1: 300;
+    --line-height-h1: 1.1667;
+    --text-transform-h1: uppercase;
+    --margin-h1: 0;
+    --font-size-h2: 2.5rem;
+    --font-weight-h2: 300;
+    --line-height-h2: 1.1667;
+    --text-transform-h2: uppercase;
+    --font-size-h3: 1.75rem;
+    --font-weight-h3: 300;
+    --line-height-h3: 1.1667;
+    --font-size-body: 1.125rem;
+    --line-height-body: 1.5;
+}
+
+@media(max-width: 999px) {}
+@media(max-width: 649px) {}
+
+body {
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    margin: var(--margin-body);
+}
+
+h1 {
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-weight-h1);
+    line-height: var(--line-height-h1);
+    text-transform: var(--text-transform-h1);
+    margin: var(--margin-h1);
+}
+
+h2 {
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-h2);
+    line-height: var(--line-height-h2);
+    text-transform: var(--text-transform-h2);
+}
+
+h3 {
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-h3);
+    line-height: var(--line-height-h3);
+}
+
+.button {
+    color: var(--secondary-white);
+    background-color: var(--secondary-vegan);
+    border-radius: 8px;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
 }
