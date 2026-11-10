@@ -182,6 +182,17 @@ footer {
     border-top: thick solid var(--secondary-sunglow);
 }
 
+/* .header-latte {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+    */
+
+.coffee-latte {
+    padding-left: 1rem;
+}
+
 @media(max-width: 1000px) {
      header {
         display: flex;
@@ -195,6 +206,13 @@ footer {
 }
     .card {
     flex: 0 0 40%;
+    }
+
+    .header-latte {
+        display: flex;
+        flex-direction: column;
+       
+        align-items: center;
     }
 }
 
@@ -224,11 +242,13 @@ header h1 {
 }
 
 .hero-image img {
-    flex: 0 0 60%;
+    flex: 0 0 70%;
 }
 
 .hero-child {
-    flex: 0 0 60%;
+    flex: 0 0 70%;
+    margin-bottom: 1rem;
+    padding-left: 0px;
 }
 
 .card-parent {
