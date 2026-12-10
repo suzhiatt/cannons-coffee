@@ -22,5 +22,5 @@ function onSubmit(event) {
 
     paragraph.textContent = sentence;
     container.appendChild(paragraph);
-
+    document.getElementById("form").hidden = true;
 }
