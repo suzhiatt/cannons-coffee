@@ -3,7 +3,7 @@ const form = document.getElementById("form");
 form.addEventListener("submit", onSubmit);
 
 function onSubmit(event) {
-    event.preventDefault;
+    event.preventDefault();
     const data = new FormData(form);
     const dataObj = Object.fromEntries(data.entries());
     console.log(dataObj);
@@ -13,7 +13,7 @@ function onSubmit(event) {
     let email = dataObj.email;
     let number = dataObj.phone;
     let comments = dataObj.comments;
-    let coffeeFlavor = dataObj.coffeFlavor;
+    let coffeeFlavor = dataObj.coffeeFlavor;
     let interest = dataObj.interest;
 
     let paragraph = document.createElement("p");
